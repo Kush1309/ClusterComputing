@@ -1,0 +1,26 @@
+{
+    "Linear Regression": {
+        "coefficients": {
+            "study_hours_per_day": 6.265425296967749,
+            "attendance_percentage": 0.21132971317844454,
+            "mental_health_rating": 1.3622220340352533,
+            "sleep_hours": 1.5471619144311617,
+            "part_time_job_encoded": 1.3587160841082024
+        },
+        "intercept": 10.547071645513865
+    },
+    "Decision Tree": {
+        "study_hours_per_day": 0.8714394878946606,
+        "attendance_percentage": 0.02343522518837315,
+        "mental_health_rating": 0.046196757366305935,
+        "sleep_hours": 0.058002577765541206,
+        "part_time_job_encoded": 0.0009259517851191592
+    },
+    "Random Forest": {
+        "study_hours_per_day": 0.82143646325665,
+        "attendance_percentage": 0.03752451172628165,
+        "mental_health_rating": 0.06557346123594246,
+        "sleep_hours": 0.06644785764623504,
+        "part_time_job_encoded": 0.0048941745018279284
+    }
+}

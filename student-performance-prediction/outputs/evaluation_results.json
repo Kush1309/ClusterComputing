@@ -1,0 +1,51 @@
+{
+    "models": {
+        "Linear Regression": {
+            "r2": 0.8463,
+            "rmse": 5.3157,
+            "mae": 4.107
+        },
+        "Decision Tree": {
+            "r2": 0.8139,
+            "rmse": 5.8496,
+            "mae": 4.575
+        },
+        "Random Forest": {
+            "r2": 0.8254,
+            "rmse": 5.6661,
+            "mae": 4.5169
+        }
+    },
+    "best_model": "Linear Regression",
+    "best_metrics": {
+        "r2": 0.8463,
+        "rmse": 5.3157,
+        "mae": 4.107
+    },
+    "ranking": [
+        {
+            "Model": "Linear Regression",
+            "R\u00b2 Score": 0.8463,
+            "RMSE": 5.3157,
+            "MAE": 4.107
+        },
+        {
+            "Model": "Random Forest",
+            "R\u00b2 Score": 0.8254,
+            "RMSE": 5.6661,
+            "MAE": 4.5169
+        },
+        {
+            "Model": "Decision Tree",
+            "R\u00b2 Score": 0.8139,
+            "RMSE": 5.8496,
+            "MAE": 4.575
+        }
+    ],
+    "evaluation_notes": {
+        "r2_definition": "Coefficient of Determination (proportion of variance explained by model)",
+        "rmse_definition": "Root Mean Squared Error (standard deviation of residuals in exam score units)",
+        "mae_definition": "Mean Absolute Error (average magnitude of score forecast errors)",
+        "metric_type": "Regression Metrics (R\u00b2 is not classification accuracy)"
+    }
+}
