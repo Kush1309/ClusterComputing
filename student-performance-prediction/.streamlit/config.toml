@@ -1,9 +1,18 @@
 [theme]
 base = "light"
-primaryColor = "#8B5A2B"
-backgroundColor = "#F7F1E5"
-secondaryBackgroundColor = "#EADDCB"
-textColor = "#2C241D"
+primaryColor = "#047857"
+backgroundColor = "#F3FAF6"
+secondaryBackgroundColor = "#E8F5EF"
+textColor = "#101828"
+font = "sans serif"
+
+[theme.sidebar]
+primaryColor = "#047857"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3FAF6"
+textColor = "#101828"
+borderColor = "#E5E7EB"
+dataframeBorderColor = "#E5E7EB"
 font = "sans serif"
 
 [server]
